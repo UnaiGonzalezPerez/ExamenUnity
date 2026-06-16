@@ -31,14 +31,6 @@ public class ShootingController : MonoBehaviour
             else
                 FailedShoot();
         }
-
-        if (Input.GetKeyDown(KeyCode.Mouse1))
-        {
-            if (CanShoot)
-                TripleShot();
-            else
-                FailedShoot();
-        }
     }
     public void Shoot()
     {
@@ -51,11 +43,6 @@ public class ShootingController : MonoBehaviour
         shot.Play();
 
         TimeSinceLastShot = 0.0f;
-    }
-
-    public void TripleShot()
-    {
-
     }
 
 
